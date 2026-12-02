@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_142">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_141">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_142</title>
+                <title>MS_141</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.142</idno>
+                <idno type="msID">MS.141</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,81 +36,59 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.142</idno>
+                        <idno type="shelfmark">MS.141</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS142</idno>
+                            <idno>MS141</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>56581</idno>
+                            <idno>64372</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
-                            <idno>MS.1755</idno>
+                            <idno></idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>db728e09-a31d-416e-93c6-dc11de460eba</idno>
+                            <idno>46a34164-b6c9-4a48-8d14-c87e17795056</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b19068335</idno>
+                            <idno>b18711881</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>Booke (A.) of excellent medicines taken out of the best written bookes. The medicines begin proued for the most parte as also other admirable thinges belonging to Phisicke taken out of the French... Whereunto are annexed certaine copies for the making of some hott waters and precious oyles, with the excellent virtues of sage and of the oake. As also how to administer purgations, vomitts, and the preparations pertaining to it before hand....</summary>
+                        <summary>Book of medicines. The receipts are in English, and arranged in alphabetical order of diseases or parts affected. On p. 16 is `A dyett for a burning argue made by the Queens Master Physitians', which seems to show that this MS. was written during Queen Elizabeth's reign-i.e. before 1603.</summary>
                         <textLang mainLang="en" source="IANA">English</textLang>
-                        <msItem n="1" xml:id="MS_142_1">
-                            <author/>
-                            <title type="original">A Booke of excellent medicines</title>
-                            <title type="standard"/>
+                        <msItem n="1" xml:id="MS_141_1">
+                            <author></author>
+                            <title type="original">Book of medicines</title>
                             <textLang mainLang="en" source="IANA">English</textLang>
-                            <filiation/>
-                            <filiation/>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
                             <supportDesc material="paper">
-                                <extent>114 pp. + 2 ll. fol.
+                                <extent>6 bl. ll. + 8 ll. + 236 pp. + 6 bl. ll. folio.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">20 cm</dim>
-                                        <dim type="length">35 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"/>
-                                        <dim type="length"/>
+                                        <dim type="width">19 cm</dim>
+                                        <dim type="length">29.5 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation/>
-                                <collation/>
-                                <condition>Binding worn. Some leaves have been cut out at the end, including the end of the Index after the entry `Sore throat'.</condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                <condition>Silk ties defective. Upper corner of fifth (blank) preliminary leaf torn away.</condition>
                             </supportDesc>
-                            <layoutDesc>
-                                <layout>
-                                    <note/>
-                                </layout>
-                            </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote script=""/>
+                            <handNote script="secretary">Written throughout in a late Elizabethan Secretary hand within red rules.</handNote>
                         </handDesc>
-                        <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration"/>
-                        </decoDesc>
-                        <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Original rough calf binding.</p>
+                                <p>Original gilt-stamped limp vellum binding, with 4 green silk ties.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>Middle 17th century</origDate>
+                            <origDate>Late 16th century</origDate>
                         </origin>
-                        <provenance/>
-                        <acquisition>Purchased 1930.</acquisition>
+                        <provenance>Armorial Library Label of `High Legh Library. cup. 9. Shelf 2. No. 5'. Crest of George Cornwall Legh [1804-1877].</provenance>
+                        <acquisition>Purchased 1931.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -126,20 +104,16 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent>
                                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, <i>Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library</i> (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
-                                <custEvent type="exhibition"/>
                                 <custEvent type="digitised">Digitised: Yes</custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <listBibl>
-                            <bibl/>
-                        </listBibl>
+                        <surrogates></surrogates>
                     </additional>
                 </msDesc>
             </sourceDesc>
@@ -163,35 +137,17 @@
                 <keywords scheme="#LCSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_">Salvia Officinalis
-                            </term>
+                            <term ref="subject_">Medicine, Traditional</term>
                         </item>
                         <item facs="">
-                            <term ref="subject_">Alcohol Drinking
-                            </term>
-                        </item>
-                        <item facs="">
-                            <term ref="subject_">Cathartics
-                            </term>
-                        </item>
-                        <item facs="">
-                            <term ref="subject_">Medicine, Traditional
-                            </term>
-                        </item>
-                        <item facs="">
-                            <term ref="subject_">Formulas, recipes, etc.
-                            </term>
-                        </item>
-                        <item facs="">
-                            <term ref="subject_">Quercus
-                            </term>
+                            <term ref="subject_">Formulas, recipes, etc.</term>
                         </item>
                     </list>
                 </keywords>
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -204,7 +160,7 @@
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>
