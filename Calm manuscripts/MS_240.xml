@@ -1,13 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng"
-            type="application/xml"
-            schematypens="http://relaxng.org/ns/structure/1.0"
-        ?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_241">
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_240">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>MS_241</title>
+        <title>MS_240</title>
         <title type="collection">Wellcome Collection</title>
         <respStmt xml:id="SM">
           <resp when="1973">Cataloguer</resp>
@@ -30,7 +27,7 @@
         <distributor>
           <email>library@wellcome.org</email>
         </distributor>
-        <idno type="msID">MS.241</idno>
+        <idno type="msID">MS.240</idno>
       </publicationStmt>
       <sourceDesc>
         <msDesc>
@@ -39,74 +36,59 @@
             <settlement>London</settlement>
             <institution>Wellcome Collection</institution>
             <repository>Wellcome Library</repository>
-            <idno type="shelfmark">MS.241</idno>
+            <idno type="shelfmark">MS.240</idno>
             <altIdentifier type="CalmRef">
-              <idno>MS241</idno>
+              <idno>MS240</idno>
             </altIdentifier>
             <altIdentifier type="accession">
-              <idno>65201</idno>
+              <idno>78829</idno>
             </altIdentifier>
             <altIdentifier type="previous">
-              <idno/>
+              <idno></idno>
             </altIdentifier>
             <altIdentifier type="CalmID">
-              <idno>ccbfe7c1-efbd-49ba-aa2d-9c60902eb99a</idno>
+              <idno>adb3ae10-a232-4101-ab2e-3103cd24ea3b</idno>
             </altIdentifier>
             <altIdentifier type="Sierra">
-              <idno>b19062916</idno>
+              <idno>b19243601</idno>
             </altIdentifier>
           </msIdentifier>
           <msContents>
-            <summary>Delli sonniferi et veneni, con li suoi antidoti et uno antidoto generale per ogni veneno semplice overo composto</summary>
+            <summary>The last section deals with astrology and the influence of the Zodiac.</summary>
             <textLang mainLang="it" source="IANA">Italian</textLang>
-            <msItem n="1" xml:id="MS_241_1">
-              <author/>
-              <title type="original">Delli sonniferi et veneni, con li suoi antidoti et uno antidoto generale per ogni veneno semplice overo composto</title>
-              <title type="standard"/>
+            <msItem n="1" xml:id="MS_240_1">
+              <author></author>
+              <title type="original">Della Fisonomia del Homo</title>
               <textLang mainLang="it" source="IANA">Italian</textLang>
-              <filiation/>
-              <filiation/>
             </msItem>
           </msContents>
           <physDesc>
             <objectDesc form="codex">
               <supportDesc material="perg">
-                <extent>3 ll. (first bl.). + 80 pp. + 3 ll. 4to.
+                <extent>56 ll. (last 2 bl.). 8vo.
                   <dimensions type="leaf" unit="cm">
-                    <dim type="width">15 cm</dim>
-                    <dim type="length">20 cm</dim>
+                    <dim type="width">9.5 cm</dim>
+                    <dim type="length">13.5 cm</dim>
                   </dimensions>
                 </extent>
-                <foliation/>
-                <collation/>
-                <condition><p>Stained throughout.</p></condition>
+                <condition><p></p></condition>
               </supportDesc>
-              <layoutDesc>
-                <layout>
-                  <note/>
-                </layout>
-              </layoutDesc>
             </objectDesc>
-            <handDesc>
-              <handNote/>
-            </handDesc>
             <decoDesc>
-              <decoNote type="rubrication">Title in red, green and black.</decoNote>
-              <decoNote type="illustration"/>
+              <decoNote type="illustration">Illustrated with pen-drawings of heads, etc. At the end is a figure of the 'Sphere' of Pythagoras.</decoNote>
             </decoDesc>
-            <additions/>
             <bindingDesc>
               <binding>
-                <p>Modern vellum binding.</p>
+                <p>Original vellum binding.</p>
               </binding>
             </bindingDesc>
           </physDesc>
           <history>
             <origin>
-              <origDate>Early 17th century</origDate>
+              <origDate>Middle 17th century</origDate>
             </origin>
             <provenance/>
-            <acquisition>Purchased 7 May 1932 (accession 65201).</acquisition>
+            <acquisition>Purchased 1932 (accession 78829).</acquisition>
           </history>
           <additional>
             <adminInfo>
@@ -122,12 +104,11 @@
                 </source>
               </recordHist>
               <availability status="free">
-                <licence/>
+                <licence></licence>
               </availability>
               <custodialHist>
                 <custEvent type="Cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Transformation Programme 2026.</custEvent>
                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
-                <custEvent type="exhibition"/>
                 <custEvent type="digitised">Digitised: No</custEvent>
               </custodialHist>
             </adminInfo>
@@ -155,17 +136,12 @@
           <list>
             <item facs="">
               <term ref="subject_">
-                <p>Toxicology</p>
+                <p>Astrology</p>
               </term>
             </item>
             <item facs="">
               <term ref="subject_">
-                <p>Antidotes</p>
-              </term>
-            </item>
-            <item facs="">
-              <term ref="subject_">
-                <p>Narcotics</p>
+                <p>Physiognomy</p>
               </term>
             </item>
           </list>
@@ -179,7 +155,7 @@
   </teiHeader>
   <text>
     <body>
-      <p/>
+      <p></p>
     </body>
   </text>
 </TEI>

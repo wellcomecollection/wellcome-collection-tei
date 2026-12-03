@@ -1,13 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng"
-            type="application/xml"
-            schematypens="http://relaxng.org/ns/structure/1.0"
-        ?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_232">
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_229">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_232</title>
+                <title>MS_229</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
@@ -30,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.232</idno>
+                <idno type="msID">MS.229</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -39,83 +36,56 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.232</idno>
+                        <idno type="shelfmark">MS.229</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS232</idno>
+                            <idno>MS229</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>48550</idno>
-                        </altIdentifier>
-                        <altIdentifier type="previous">
-                            <idno/>
+                            <idno>51065</idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>dc17e7fe-d7b4-4887-8233-421f8dedb75a</idno>
+                            <idno>cfc24dce-661a-445c-8cc7-bd5c8992daac</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b18729277</idno>
+                            <idno>b19306866</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>[Cours de chirurgie par demandes et réponses.] Inside the cover 'Ex libris Anis Daugny compagnon chirurgien demeurant chez monsieur Desprez maître chirurgien' and below by another hand 'Ce livre apartient [sic] a moi François daugny...' On p. 1, in the margin: 'Pour daugny chirurgien a Montpellier 1652 Pour amiel chirurgien á Montpellier 1652'. Written inside the lower cover: 'Daugny chirurgien á Paris'.  Produced in Montpellier.</summary>
+                        <summary>Livre de recettes contre les maladies des chevaux: with additional receipts by a later 17th cent. hand, etc. On the first leaf:'LE AV NAR'. The last section is headed in capital letters: 'Leszacament [sic] Quil F Avlt Ferre A Vn Companon Qant Il Se Vevlt Passer Maistre De Loffice De Marich Avt A Tovlouze 1608' This is in the form of Question and Answer. At the end 'Fin de leszaman [sic] de toulouze 1608 escrit par darnol estant a paris 1608'.</summary>
                         <textLang mainLang="fr" source="IANA">French</textLang>
-                        <msItem n="1" xml:id="MS_232_1">
-                            <author>Daugny, Anis &amp; Amiel, François</author>
-                            <title type="original">Daugny, Anis &amp; Amiel, François</title>
-                            <title type="standard"/>
+                        <msItem n="1" xml:id="MS_229_1">
+                            <author></author>
+                            <title type="original">Darnol</title>
                             <textLang mainLang="fr" source="IANA">French</textLang>
-                            <filiation>It is possible that the MS. was the joint possession or work of these two surgeons. Amiel seems to have practised later at Pézenas in 1653, as is shown by inscriptions on p. 33 and p. 105.</filiation>
-                            <filiation/>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
-                            <supportDesc material="paper">1 volume
-                                <extent>214 pp. 4to. Original limp vellum binding, leather ties wanting.
+                            <supportDesc material="paper">
+                                <extent>88 ff. + 13 ll. + 17 bl. ll. + 7ll. (last bl.). 4to.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">14.5 cm</dim>
+                                        <dim type="width">13.5 cm</dim>
                                         <dim type="length">19.5 cm</dim>
                                     </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"></dim>
-                                        <dim type="length"></dim>
-                                    </dimensions>
                                 </extent>
-                                <foliation/>
-                                <collation/>
-                                <condition>Many leaves stained and frayed at the margins. Three leaves have been cut out before p. 1.
-                                </condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                <foliation>The foliation of the first section is irregular but ff. 5, 10, 14, 16, 40, 63, 64, 67, 76, 79 and 83 appear to be missing.</foliation>
+                                <condition>There are some leaves torn out at the end.</condition>
                             </supportDesc>
-                            <layoutDesc>
-                                <layout writtenLines="">
-                                    <note/>
-                                </layout>
-                            </layoutDesc>
                         </objectDesc>
-                        <handDesc>
-                            <handNote script=""/>
-                        </handDesc>
-                        <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration"/>
-                        </decoDesc>
-                        <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Original limp vellum binding, leather ties wanting.</p>
+                                <p>Vellum binding, with leather ties, from part of a 17th cent. legal document.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>1647-1648</origDate>
+                            <origDate>1608</origDate>
                         </origin>
-                        <provenance>Signatures of Daugny and Amiel are found inside the covers, and on various pages of the text.</provenance>
-                        <acquisition>Purchased from David and Orioli, from Lot no. 154 from Cat. 38, for £3 3s 0d on 28 August 1928.</acquisition>
-                    </history>
+                        <provenance>On the first fly-leaf autograph of V. De Savary [19th cent.].On the first leaf: 'Ce present livre est a moy leaunar richard' and below 'LE AV NAR'.</provenance>
+                        <acquisition>Purchased on 20th August 1929 from Grafton and co., under lot no. 593 from catalogue 76, for £5.
+                        </acquisition>
+                    </history>	
                     <additional>
                         <adminInfo>
                             <recordHist>
@@ -130,25 +100,17 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                            </availability>
-                            <availability>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
                                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
-                                <custEvent type="exhibition"/>
                                 <custEvent type="digitised">Digitised: </custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <surrogates/>
                         <listBibl>
-                            <bibl/>
-                        </listBibl>
-                        <listBibl>
-                            <bibl/>
+                            <bibl></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -174,7 +136,17 @@
                     <list>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Surgery</p>
+                                <p>Formulas, recipes, etc.</p>
+                            </term>
+                        </item>
+                        <item facs="">
+                            <term ref="subject_">
+                                <p>Veterinary Medicine</p>
+                            </term>
+                        </item>
+                        <item facs="">
+                            <term ref="subject_">
+                                <p>Horses</p>
                             </term>
                         </item>
                     </list>
@@ -182,7 +154,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -195,7 +167,7 @@
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>

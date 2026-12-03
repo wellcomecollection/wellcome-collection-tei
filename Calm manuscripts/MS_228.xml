@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_234">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_228">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_234</title>
+                <title>MS_228</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.234</idno>
+                <idno type="msID">MS.228</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,82 +36,63 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.234</idno>
+                        <idno type="shelfmark">MS.228</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS234</idno>
+                            <idno>MS228</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>69090</idno>
+                            <idno>52580</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
                             <idno/>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>f3400caa-0c1a-4189-ab12-6e256706262e</idno>
+                            <idno>2475d013-aeb7-4bd7-829f-9eff70661855</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b19492649</idno>
+                            <idno>b19695433</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>A student's notes of lectures: the second half of the work is on fevers.</summary>
+                        <summary>Physiognomia et chiromantia. 
+                          Fol. 1 (Begins) Chiromantia diuinationis species est, quae per / linearum manuum inspectionem celebratur... 2 Physignomia [sic] M Dani. / Recte Cicero hunc philosophum appellat ...44 ... uel torturam significat aut contractionem membrorum.
+                        </summary>
                         <textLang mainLang="la" source="IANA">Latin</textLang>
-                        <msItem n="1" xml:id="MS_234_1">
-                            <author/>
-                            <title type="original">De principiis medicinae</title>
-                            <title type="standard"/>
+                        <msItem n="1" xml:id="MS_228_1">
+                            <author>Danus, Laurentius Augustanus (1523-1599)</author>
+                            <title type="original">Physiognomia et chiromantia.</title>
                             <textLang mainLang="la" source="IANA">Latin</textLang>
-                            <filiation/>
-                            <filiation/>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
-                            <supportDesc material="paper">1 volume
-                                <extent>88 ll. 4to.
+                            <supportDesc material="codex">
+                                <extent>48 ll. (last 3 bl.). 4to.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">15 cm</dim>
-                                        <dim type="length">21 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"></dim>
-                                        <dim type="length"></dim>
+                                        <dim type="width">15.5 cm</dim>
+                                        <dim type="length">20 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation/>
-                                <collation/>
                                 <condition>
-                                    </condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                    <p>Lower corners of first and third leaves torn off.</p>
+                                </condition>
                             </supportDesc>
-                            <layoutDesc>
-                                <layout writtenLines="">
-                                    <note/>
-                                </layout>
-                            </layoutDesc>
                         </objectDesc>
-                        <handDesc>
-                            <handNote script=""/>
-                        </handDesc>
                         <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration"/>
+                            <decoNote type="illustration">Illustrated by numerous pen-drawings of hands and heads.</decoNote>
                         </decoDesc>
-                        <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Vellum binding.</p>
+                                <p>Unbound.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>Middle 17th century</origDate>
+                            <origDate>Middle 16th century</origDate>
                         </origin>
-                        <provenance/>
-                        <acquisition>Purchased 1935.</acquisition>
+                        <provenance>An owner's name has been erased on the first leaf, all that is now legible is 'Sum Iohannis..[Frei?]burgensis'.</provenance>
+                        <acquisition>Purchased 1930.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -127,25 +108,17 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                            </availability>
-                            <availability>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
                                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
-                                <custEvent type="exhibition"/>
-                                <custEvent type="digitised">Digitised: </custEvent>
+                                <custEvent type="digitised">Digitised: Yes (available online)</custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <surrogates/>
                         <listBibl>
-                            <bibl/>
-                        </listBibl>
-                        <listBibl>
-                            <bibl/>
+                            <bibl></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -171,12 +144,12 @@
                     <list>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Pathology</p>
+                                <p>Palmistry</p>
                             </term>
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Fever</p>
+                                <p>Physiognomy</p>
                             </term>
                         </item>
                     </list>
@@ -184,7 +157,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -192,12 +165,12 @@
         </profileDesc>
         <revisionDesc>
             <change when="2026-05-05" who="Victoria Sloyan">Transformed Calm xml export to TEI xml file using a transformation scenario</change>
-            <change when="2026-11-23" who="Hannah Nagle">Manual edits following automated Calm-TEI transformation</change>
+            <change when="2026-11-13" who="Hannah Nagle">Manual edits following automated Calm-TEI transformation</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>

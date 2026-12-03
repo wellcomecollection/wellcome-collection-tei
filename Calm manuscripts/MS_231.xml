@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_229">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_231">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_229</title>
+                <title>MS_231</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
                     <persName>S. A. J. Moorat</persName>
                 </respStmt>
-                <respStmt xml:id="RM">
-                    <resp when="2002-10-08">Calm encoder</resp>
-                    <persName>Macfarlr</persName>
+                <respStmt xml:id="MH">
+                    <resp when="2003-12-22">Calm encoder</resp>
+                    <persName>Hiltoncm</persName>
                 </respStmt>
             </titleStmt>
             <publicationStmt>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.229</idno>
+                <idno type="msID">MS.231</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,83 +36,72 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.229</idno>
+                        <idno type="shelfmark">MS.231</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS229</idno>
+                            <idno>MS231</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>51065</idno>
+                            <idno>76058</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
-                            <idno/>
+                            <idno></idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>cfc24dce-661a-445c-8cc7-bd5c8992daac</idno>
+                            <idno>b7bdd39a-1ac5-42ac-bc75-0bde75ea8b6c</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b19306866</idno>
+                            <idno>b19676724</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>Livre de recettes contre les maladies des chevaux: with additional receipts by a later 17th cent. hand, etc. On the first leaf:'LE AV NAR'. The last section is headed in capital letters: 'Leszacament [sic] Quil F Avlt Ferre A Vn Companon Qant Il Se Vevlt Passer Maistre De Loffice De Marich Avt A Tovlouze 1608' This is in the form of Question and Answer. At the end 'Fin de leszaman [sic] de toulouze 1608 escrit par darnol estant a paris 1608'.</summary>
-                        <textLang mainLang="fr" source="IANA">French</textLang>
-                        <msItem n="1" xml:id="MS_229_1">
-                            <author/>
-                            <title type="original">Darnol</title>
-                            <title type="standard"/>
-                            <textLang mainLang="fr" source="IANA">French</textLang>
-                            <filiation/>
-                            <filiation/>
+                        <summary><p>Sferamundi: Fol. 1 AL padre al filio: et ad spirito sancto/Per ogni secul sia gloria: et honore./ 18 Doue si nauicca e finisse qui/L asia magiore [sic] el fiume tanai.//Finis.//(Within an outlined scroll in red) Questa sie opera del fa. ri. na.</p></summary>
+                        <textLang mainLang="" source="IANA"/>
+                        <msItem n="1" xml:id="MS_231_1">
+                            <author></author>
+                            <title type="original">Gregorio Dati (1362-1436)</title>
+                            <title type="standard">Previous title, changed June 2024: "Leonardo de Pierio Dati (-1426)"</title>
+                            <filiation><p>Farina has not been identified, but is presumably the name of the scribe. For a note on the contents of this poem, cf. entry for MS.230.</p>
+                                <p>The Authorship of the work is disputed. The 1859 B.M. Catalogue assigns it to Leonardo Dati, and not to Gregorio [1362-1436] and this attribution was originally used in this catalogue record (though it also confused Leonardo di Stagio Dati with Leonardo de Piero Dati). However, the work is attributed to Leonardo's brother Gregorio in the G.K.W. and in Klebs and modern scholarship agrees the evidence is strongly in favour of crediting Gregorio with authorship. It was first printed at Florence in 1472, and there were a number of other 15th cent. editions.</p></filiation>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
-                            <supportDesc material="paper">1 volume
-                                <extent>88 ff. + 13 ll. + 17 bl. ll. + 7ll. (last bl.). 4to.
+                            <supportDesc material="paper">
+                                <extent>18 ll folio.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">13.5 cm</dim>
-                                        <dim type="length">19.5 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"></dim>
-                                        <dim type="length"></dim>
+                                        <dim type="width">20 cm</dim>
+                                        <dim type="length">29.5 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation>The foliation of the first section is irregular but ff. 5, 10, 14, 16, 40, 63, 64, 67, 76, 79 and 83 appear to be missing.</foliation>
-                                <collation/>
-                                <condition>There are some leaves torn out at the end.</condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                <foliation>A foliation has been supplied in pencil.</foliation>
+                                <condition><p>Margins of some leaves frayed, with slight loss of text: second leaf torn.</p>
+                                 </condition>
                             </supportDesc>
                             <layoutDesc>
-                                <layout writtenLines="">
-                                    <note/>
-                                </layout>
+                                <layout writtenLines="32">Written 32 to lines to a page in Italian ottava rima.</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote script=""/>
+                            <handNote script="Gothic">Written in a rounded gothic hand.</handNote>
                         </handDesc>
                         <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration"/>
+                            <decoNote type="illustration">Illustrated with 8 astronomical figures in water-colour.</decoNote>
+                            <decoNote type="rubrication">Initial A on the first leaf in red and yellow, some headings in red.</decoNote>
                         </decoDesc>
                         <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Vellum binding, with leather ties, from part of a 17th cent. legal document.</p>
+                                <p>Unbound.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>1608</origDate>
+                            <origDate>c.1475</origDate>
                         </origin>
-                        <provenance>On the first fly-leaf autograph of V. De Savary [19th cent.].On the first leaf: 'Ce present livre est a moy leaunar richard' and below 'LE AV NAR'.</provenance>
-                        <acquisition>Purchased on 20th August 1929 from Grafton and co., under lot no. 593 from catalogue 76, for £5.
-                        </acquisition>
-                    </history>	
+                        <provenance/>
+                        <acquisition>Purchased from Hodgson London, from Lot 551, on 9-11 December 1931.</acquisition>
+                    </history>
                     <additional>
                         <adminInfo>
                             <recordHist>
@@ -127,25 +116,17 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                            </availability>
-                            <availability>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
                                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
-                                <custEvent type="exhibition"/>
-                                <custEvent type="digitised">Digitised: </custEvent>
+                                <custEvent type="digitised">Digitised: Yes</custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <surrogates/>
                         <listBibl>
-                            <bibl/>
-                        </listBibl>
-                        <listBibl>
-                            <bibl/>
+                            <bibl><p>The <a href="https://sites.google.com/ncf.edu/sfera-project/home">Sfera Project</a> is the home of numerous scholarly efforts concerning the work, including a list of all known manuscript versions.</p></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -171,17 +152,27 @@
                     <list>
                         <item facs="">
                             <term ref="subject_">
-                                <p><p>Formulas, recipes, etc.</p>
+                                <p>Astronomy</p>
                             </term>
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Veterinary Medicine</p>
+                                <p>Mathematical geography</p>
                             </term>
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Horses</p>
+                                <p>Geography, Ancient</p>
+                            </term>
+                        </item>
+                        <item facs="">
+                            <term ref="subject_">
+                                <p>Poetry</p>
+                            </term>
+                        </item>
+                        <item facs="">
+                            <term ref="subject_">
+                                <p>Maps</p>
                             </term>
                         </item>
                     </list>
@@ -189,7 +180,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -202,7 +193,7 @@
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>

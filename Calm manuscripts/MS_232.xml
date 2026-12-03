@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_235">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_232">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_235</title>
+                <title>MS_232</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.235</idno>
+                <idno type="msID">MS.232</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,82 +36,57 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.235</idno>
+                        <idno type="shelfmark">MS.232</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS235</idno>
+                            <idno>MS232</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>67235</idno>
+                            <idno>48550</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
-                            <idno/>
+                            <idno></idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>ae68960c-ab7c-4a7f-8a68-0d075edcb3b1</idno>
+                            <idno>dc17e7fe-d7b4-4887-8233-421f8dedb75a</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b1957437x</idno>
+                            <idno>b18729277</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>A 'Consilium' by an un-named physician, probably of German provenance.</summary>
-                        <textLang mainLang="la" source="IANA">Latin</textLang>
-                        <msItem n="1" xml:id="MS_235_1">
-                            <author/>
-                            <title type="original">De regimine praeseruatiuo contra apoplexiam</title>
-                            <title type="standard"/>
-                            <textLang mainLang="la" source="IANA">Latin</textLang>
-                            <filiation/>
-                            <filiation/>
+                        <summary>[Cours de chirurgie par demandes et réponses.] Inside the cover 'Ex libris Anis Daugny compagnon chirurgien demeurant chez monsieur Desprez maître chirurgien' and below by another hand 'Ce livre apartient [sic] a moi François daugny...' On p. 1, in the margin: 'Pour daugny chirurgien a Montpellier 1652 Pour amiel chirurgien á Montpellier 1652'. Written inside the lower cover: 'Daugny chirurgien á Paris'.  Produced in Montpellier.</summary>
+                        <textLang mainLang="fr" source="IANA">French</textLang>
+                        <msItem n="1" xml:id="MS_232_1">
+                            <author>Daugny, Anis &amp; Amiel, François</author>
+                            <title type="original">Daugny, Anis &amp; Amiel, François</title>
+                            <textLang mainLang="fr" source="IANA">French</textLang>
+                            <filiation>It is possible that the MS. was the joint possession or work of these two surgeons. Amiel seems to have practised later at Pézenas in 1653, as is shown by inscriptions on p. 33 and p. 105.</filiation>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
-                            <supportDesc material="paper">1 volume
-                                <extent>1 bl. l. + 9 [11] ff. 4to.
+                            <supportDesc material="paper">
+                                <extent>214 pp. 4to. Original limp vellum binding, leather ties wanting.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">15.5 cm</dim>
-                                        <dim type="length">21.5 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"/>
-                                        <dim type="length"/>
+                                        <dim type="width">14.5 cm</dim>
+                                        <dim type="length">19.5 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation/>
-                                <collation/>
-                                <condition>Last 2 ll. torn away: damp-stained throughout.
-                                </condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                <condition>Many leaves stained and frayed at the margins. Three leaves have been cut out before p. 1.</condition>
                             </supportDesc>
-                            <layoutDesc>
-                                <layout writtenLines="">
-                                    <note/>
-                                </layout>
-                            </layoutDesc>
                         </objectDesc>
-                        <handDesc>
-                            <handNote script=""/>
-                        </handDesc>
-                        <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration"/>
-                        </decoDesc>
-                        <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Unbound. Last 2 ll.</p>
+                                <p>Original limp vellum binding, leather ties wanting.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>Middle 16th century</origDate>
+                            <origDate>1647-1648</origDate>
                         </origin>
-                        <provenance/>
-                        <acquisition>Particulars of acquisition not known.</acquisition>
+                        <provenance>Signatures of Daugny and Amiel are found inside the covers, and on various pages of the text.</provenance>
+                        <acquisition>Purchased from David and Orioli, from Lot no. 154 from Cat. 38, for £3 3s 0d on 28 August 1928.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -127,25 +102,16 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                            </availability>
-                            <availability>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
                                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
-                                <custEvent type="exhibition"/>
-                                <custEvent type="digitised">Digitised: </custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <surrogates/>
                         <listBibl>
-                            <bibl/>
-                        </listBibl>
-                        <listBibl>
-                            <bibl/>
+                            <bibl></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -171,7 +137,7 @@
                     <list>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Stroke</p>
+                                <p>Surgery</p>
                             </term>
                         </item>
                     </list>
@@ -179,7 +145,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -187,12 +153,13 @@
         </profileDesc>
         <revisionDesc>
             <change when="2026-05-05" who="Victoria Sloyan">Transformed Calm xml export to TEI xml file using a transformation scenario</change>
-            <change when="2026-11-23" who="Hannah Nagle">Manual edits following automated Calm-TEI transformation</change>
+            <change when="2026-11-16" who="Hannah Nagle">Manual edits following automated Calm-TEI transformation</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>
+

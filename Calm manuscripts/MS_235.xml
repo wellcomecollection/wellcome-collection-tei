@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_233">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_235">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_233</title>
+                <title>MS_235</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.233</idno>
+                <idno type="msID">MS.235</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,82 +36,57 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.233</idno>
+                        <idno type="shelfmark">MS.235</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS233</idno>
+                            <idno>MS235</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>16461</idno>
+                            <idno>67235</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
-                            <idno/>
+                            <idno></idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>564c70ab-77f2-4c8c-b16d-835596f21ea5</idno>
+                            <idno>ae68960c-ab7c-4a7f-8a68-0d075edcb3b1</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b19567066</idno>
+                            <idno>b1957437x</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>This MS. is a Dutch translation of the first part of the 'De alchimia opuscula' published by Cyriacus Jacobus at Frankfort in 1550 in Latin. The order of the tracts is different from that of the original. Contents: 1. Correctio Fatuorum. 2. Clangor Buccinae. 3. Lully (R.). Vade mecum. 4. Vrouwens Werck ende Kinder Spel [Opus mulierum]. 5. [Arnoldus de Villanova.] Semita semitae. 6. Avicenna. De tinctura metallorum. 7. Lully (R.). Compendium der Arte der Transmutatien. 8. [Montanor (G. de).] Scala philosophorum. [Incomplete.]</summary>
-                        <textLang mainLang="nl" source="IANA">Dutch</textLang>
-                        <msItem n="1" xml:id="MS_233_1">
-                            <author/>
-                            <title type="original">De alchimia opuscula complura veterum philosophorum: in Dutch. (Incomplete)</title>
-                            <title type="standard"/>
-                            <textLang mainLang="nl" source="IANA">Dutch</textLang>
-                            <filiation/>
-                            <filiation/>
+                        <summary>A 'Consilium' by an un-named physician, probably of German provenance.</summary>
+                        <textLang mainLang="la" source="IANA">Latin</textLang>
+                        <msItem n="1" xml:id="MS_235_1">
+                            <author></author>
+                            <title type="original">De regimine praeseruatiuo contra apoplexiam</title>
+                            <textLang mainLang="la" source="IANA">Latin</textLang>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
-                            <supportDesc material="paper">1 volume
-                                <extent>70 ll. folio. Original vellum binding.
+                            <supportDesc material="paper">
+                                <extent>1 bl. l. + 9 [11] ff. 4to.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">20 cm</dim>
-                                        <dim type="length">29 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"></dim>
-                                        <dim type="length"></dim>
+                                        <dim type="width">15.5 cm</dim>
+                                        <dim type="length">21.5 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation/>
-                                <collation/>
-                                <condition>All after the beginning of the '8de graet' of the 'Scala philosophorum' is wanting, as well as the whole of the pseudo-Aristotelian 'Practica lapidis philosophici'.
-                                    </condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                <condition>Last 2 ll. torn away: damp-stained throughout.
+                                </condition>
                             </supportDesc>
-                            <layoutDesc>
-                                <layout writtenLines="">
-                                    <note/>
-                                </layout>
-                            </layoutDesc>
                         </objectDesc>
-                        <handDesc>
-                            <handNote script=""/>
-                        </handDesc>
-                        <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration"/>
-                        </decoDesc>
-                        <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Original vellum binding.</p>
+                                <p>Unbound. Last 2 ll.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>Late 16th century</origDate>
+                            <origDate>Middle 16th century</origDate>
                         </origin>
-                        <provenance>On the recto of the first leaf, autograph inscription by 'Juan Martin de Oloris[z] Cirusano maior del terscio del Mester del Campo Don Pedro Cavalla fecha en Oudenarda...1662'. Below 'Este libro es de Juan de Oloris[z] ...en Cambray... 1639'. On the verso of the same leaf, by the hand of the writer of the MS.: 'Copie van eenes boeck geschreven met de hand gheheets [?] 'Turba' die mij ghelient [?] is van Mr Guillaume Le Petit goudsmidt'.</provenance>
-                        <acquisition>Purchased from Christie's for £1 15d 0s on 14 July 1906.</acquisition>
+                        <provenance/>
+                        <acquisition>Particulars of acquisition not known.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -127,25 +102,16 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                            </availability>
-                            <availability>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
                                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
-                                <custEvent type="exhibition"/>
-                                <custEvent type="digitised">Digitised: </custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <surrogates/>
                         <listBibl>
-                            <bibl/>
-                        </listBibl>
-                        <listBibl>
-                            <bibl/>
+                            <bibl></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -171,7 +137,7 @@
                     <list>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Alchemy</p>
+                                <p>Stroke</p>
                             </term>
                         </item>
                     </list>
@@ -179,7 +145,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -192,8 +158,7 @@
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>
-

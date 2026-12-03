@@ -1,13 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng"
-            type="application/xml"
-            schematypens="http://relaxng.org/ns/structure/1.0"
-        ?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_240">
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_239">
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>MS_240</title>
+        <title>MS_239</title>
         <title type="collection">Wellcome Collection</title>
         <respStmt xml:id="SM">
           <resp when="1973">Cataloguer</resp>
@@ -30,7 +27,7 @@
         <distributor>
           <email>library@wellcome.org</email>
         </distributor>
-        <idno type="msID">MS.240</idno>
+        <idno type="msID">MS.239</idno>
       </publicationStmt>
       <sourceDesc>
         <msDesc>
@@ -39,71 +36,65 @@
             <settlement>London</settlement>
             <institution>Wellcome Collection</institution>
             <repository>Wellcome Library</repository>
-            <idno type="shelfmark">MS.240</idno>
+            <idno type="shelfmark">MS.239</idno>
             <altIdentifier type="CalmRef">
-              <idno>MS240</idno>
+              <idno>MS239</idno>
             </altIdentifier>
             <altIdentifier type="accession">
-              <idno>78829</idno>
+              <idno>56328</idno>
             </altIdentifier>
             <altIdentifier type="previous">
-              <idno/>
+              <idno></idno>
             </altIdentifier>
             <altIdentifier type="CalmID">
-              <idno>adb3ae10-a232-4101-ab2e-3103cd24ea3b</idno>
+              <idno>ad542b4e-0da4-413e-89c7-2513108028b8</idno>
             </altIdentifier>
             <altIdentifier type="Sierra">
-              <idno>b19243601</idno>
+              <idno>b19683558</idno>
             </altIdentifier>
           </msIdentifier>
           <msContents>
-            <summary>The last section deals with astrology and the influence of the Zodiac.</summary>
-            <textLang mainLang="it" source="IANA">Italian</textLang>
-            <msItem n="1" xml:id="MS_240_1">
-              <author/>
-              <title type="original">Della Fisonomia del Homo</title>
-              <title type="standard"/>
-              <textLang mainLang="it" source="IANA">Italian</textLang>
-              <filiation/>
-              <filiation/>
+            <summary>Practica et accurtaciones Georgii Ryplay et Raimundi.</summary>
+            <textLang mainLang="la" source="IANA">Latin</textLang>
+            <msItem n="1" xml:id="MS_239_1">
+              <author key="person_39386049">Dee, John (1527-1608)</author>
+              <title type="original">Practica et accurtaciones Georgii Ryplay et Raimundi</title>
+              <textLang mainLang="la" source="IANA">Latin</textLang>
+              <textLang mainLang="en" source="IANA">English</textLang>
+              <filiation>The manuscript is listed as DM90 (under manuscripts 'known to have formed part of Dee's library but not [appearing] in his catalogue or lists') in 'John Dee's Library Catalogue', ed. by Julian Roberts and Andrew G. Watson (London: Bibliographical Society, 1990), p. 172.</filiation>
             </msItem>
           </msContents>
           <physDesc>
             <objectDesc form="codex">
               <supportDesc material="perg">
-                <extent>56 ll. (last 2 bl.). 8vo.
+                <extent>1 bl. l. + 67 pp. (last 3 ll. bl.). 4to.
                   <dimensions type="leaf" unit="cm">
-                    <dim type="width">9.5 cm</dim>
-                    <dim type="length">13.5 cm</dim>
+                    <dim type="width">15 cm</dim>
+                    <dim type="length">20.5 cm</dim>
                   </dimensions>
-                </extent><foliation/><collation/><condition><p/><p/><p/><p/></condition>
+                </extent>
+                <condition><p>Some margins frayed.</p></condition>
               </supportDesc>
-              <layoutDesc>
-                <layout>
-                  <note/>
-                </layout>
-              </layoutDesc>
             </objectDesc>
             <handDesc>
-              <handNote/>
+              <handNote scribe="sole">There seems little doubt that this MS. is written in the hand of the famous astrologer and alchemist <persName key="person_39386049">John Dee</persName>. On pp. 15, 39, 49, 58 and 81 the characteristic initials J.D. are found, identical with those in authentic Dee MSS. On p. 13 is the small 'ladder sign' mentioned by M. R. James in his 'Preface to the List of MSS. formerly owned by Dr. John Dee', 1921.</handNote>
+              <handNote script="hybrida">Written partly in italic, and partly in a secretary hand.</handNote>
             </handDesc>
             <decoDesc>
-              <decoNote type="marginal"/>
-              <decoNote type="illustration">Illustrated with pen-drawings of heads, etc. At the end is a figure of the 'Sphere' of Pythagoras.</decoNote>
+              <decoNote type="illustration">On p. 25 is a rough pen-drawing of a 'longe receptory' used in the sublimation process.</decoNote>
             </decoDesc>
-            <additions/>
             <bindingDesc>
               <binding>
-                <p>Original vellum binding.</p>
+                <p>Unbound; cover is printed sheet which is identified as gathering "Q" from William Perkins' 'Armilla aurea … editio secunda' (Cambridge, 1591?). STC (2nd ed.) 19655a.</p>
               </binding>
             </bindingDesc>
           </physDesc>
           <history>
             <origin>
-              <origDate>Middle 17th century</origDate>
+              <origDate>Late 16th century</origDate>
             </origin>
-            <provenance/>
-            <acquisition>Purchased 1932 (accession 78829).</acquisition>
+            <provenance>Inside the first blank leaf is written in pencil 'Horwoods List No. 101'. (I.e. Alfred John Horwood [1821-1881], Inspector in the Royal Commission on Historical Manuscripts.) Inserted is a note on this MS. on four leaves, probably by the Cataloguer at Sotheby's.</provenance>
+            <acquisition>Purchased at Sotheby's 17/2/1931, Lot 359A (accession 56328).</acquisition>
           </history>
           <additional>
             <adminInfo>
@@ -119,12 +110,11 @@
                 </source>
               </recordHist>
               <availability status="free">
-                <licence/>
+                <licence></licence>
               </availability>
               <custodialHist>
                 <custEvent type="Cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Transformation Programme 2026.</custEvent>
                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
-                <custEvent type="exhibition"/>
                 <custEvent type="digitised">Digitised: No</custEvent>
               </custodialHist>
             </adminInfo>
@@ -148,16 +138,16 @@
     </encodingDesc>
     <profileDesc>
       <textClass>
+        <keywords scheme="#LCSH">
+          <list>
+            <item></item>
+          </list>
+        </keywords>
         <keywords scheme="#MeSH">
           <list>
             <item facs="">
               <term ref="subject_">
-                <p>Astrology</p>
-              </term>
-            </item>
-            <item facs="">
-              <term ref="subject_">
-                <p>Physiognomy</p>
+                <p>Alchemy</p>
               </term>
             </item>
           </list>
@@ -166,12 +156,12 @@
     </profileDesc>
     <revisionDesc>
       <change when="2026-05-05" who="Victoria Sloyan">Transformed Calm xml export to TEI xml file using a transformation scenario</change>
-      <change when="2026-11-17" who="Victoria Sloyan">Manual edits following automated Calm-TEI transformation</change>
+      <change when="2026-11-16" who="Victoria Sloyan">Manual edits following automated Calm-TEI transformation</change>
     </revisionDesc>
   </teiHeader>
   <text>
     <body>
-      <p/>
+      <p></p>
     </body>
   </text>
 </TEI>

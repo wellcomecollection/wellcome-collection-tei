@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_223">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_233">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_223</title>
+                <title>MS_233</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.223</idno>
+                <idno type="msID">MS.233</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,83 +36,57 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.223</idno>
+                        <idno type="shelfmark">MS.233</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS223</idno>
+                            <idno>MS233</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>11996</idno>
+                            <idno>16461</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
                             <idno></idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>a9ecc961-1816-4e2f-a231-89f0e1ce0b1e</idno>
+                            <idno>564c70ab-77f2-4c8c-b16d-835596f21ea5</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b18596393</idno>
+                            <idno>b19567066</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary>Letter-book containing copies of correspondence mainly between Cucino and the Proveditori alla Sanità of Venice: dated 1555-1558.</summary>
-                        <note>Cucino was 'Medico dell' Officio della Sanità as well as 'Medico dell' Officio' to both the New and Old Lazarettos, and the letters deal mainly with these two hospitals.</note>
-                        <textLang mainLang="it" source="IANA">Italian</textLang>
-                        <msItem n="1" xml:id="MS_223_1">
-                            <author>Cucino, Lodovico</author>
-                            <title type="original">Cucino, Lodovico</title>
-                            <title type="standard"></title>
-                            <textLang mainLang="it" source="IANA">Italian</textLang>
-                            <filiation></filiation>
+                        <summary>This MS. is a Dutch translation of the first part of the 'De alchimia opuscula' published by Cyriacus Jacobus at Frankfort in 1550 in Latin. The order of the tracts is different from that of the original. Contents: 1. Correctio Fatuorum. 2. Clangor Buccinae. 3. Lully (R.). Vade mecum. 4. Vrouwens Werck ende Kinder Spel [Opus mulierum]. 5. [Arnoldus de Villanova.] Semita semitae. 6. Avicenna. De tinctura metallorum. 7. Lully (R.). Compendium der Arte der Transmutatien. 8. [Montanor (G. de).] Scala philosophorum. [Incomplete.]</summary>
+                        <textLang mainLang="nl" source="IANA">Dutch</textLang>
+                        <msItem n="1" xml:id="MS_233_1">
+                            <author></author>
+                            <title type="original">De alchimia opuscula complura veterum philosophorum: in Dutch. (Incomplete)</title>
+                            <textLang mainLang="nl" source="IANA">Dutch</textLang>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
                             <supportDesc material="paper">
-                                <extent>ff. 3-103. 4to.
+                                <extent>70 ll. folio. Original vellum binding.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">14 cm</dim>
-                                        <dim type="length">21 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"></dim>
-                                        <dim type="length"></dim>
+                                        <dim type="width">20 cm</dim>
+                                        <dim type="length">29 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation></foliation>
-                                <collation></collation>
-                                <condition>The first two leaves and all after fol. 103 are wanting. Many leaves foxed.</condition>
-                                <support>
-                                    <watermark></watermark>/>
-                                </support>
+                                <condition>All after the beginning of the '8de graet' of the 'Scala philosophorum' is wanting, as well as the whole of the pseudo-Aristotelian 'Practica lapidis philosophici'.
+                                    </condition>
                             </supportDesc>
-                            <layoutDesc>
-                                <layout writtenLines="">
-                                </layout>
-                            </layoutDesc>
                         </objectDesc>
-                        <handDesc>
-                            <handNote scribe="sole"></handNote>
-                            <handNote script=""></handNote>
-                        </handDesc>
-                        <decoDesc>
-                            <decoNote type="marginal"></decoNote>
-                            <decoNote type="illustration"></decoNote>
-                        </decoDesc>
-                        <additions></additions>
                         <bindingDesc>
                             <binding>
-                                <p>18th cent. vellum binding.</p>
+                                <p>Original vellum binding.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>c. 1600</origDate>
-                            <origPlace>Produced in Venice.</origPlace>
+                            <origDate>Late 16th century</origDate>
                         </origin>
-                        <provenance>From the Sneyd Library with Ex-libris of Walter Sneyd [1809-1888], and a catalogue slip of an Italian library with shelf mark 'No. 126 Lib. 1. Scaf. 8': written in an 18th cent. hand.</provenance>
-                        <acquisition>Purchased 9th November 1905 from Maggs for £1 4s (price for two items).</acquisition>
-                        <acquisition type="accrual"></acquisition>
+                        <provenance>On the recto of the first leaf, autograph inscription by 'Juan Martin de Oloris[z] Cirusano maior del terscio del Mester del Campo Don Pedro Cavalla fecha en Oudenarda...1662'. Below 'Este libro es de Juan de Oloris[z] ...en Cambray... 1639'. On the verso of the same leaf, by the hand of the writer of the MS.: 'Copie van eenes boeck geschreven met de hand gheheets [?] 'Turba' die mij ghelient [?] is van Mr Guillaume Le Petit goudsmidt'.</provenance>
+                        <acquisition>Purchased from Christie's for £1 15d 0s on 14 July 1906.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -127,18 +101,15 @@
                                     </bibl>
                                 </source>
                             </recordHist>
-                            <availability status="free"></availability>
-                            <availability>
-                                <licence/>
+                            <availability status="free">
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
-                                <custEvent type="Cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Transformation Programme 2026.</custEvent>
-                                <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, <i>Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library</i> (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
-                                <custEvent type="exhibition"/>
-                                <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent>
+                                <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
+                                <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
                             </custodialHist>
                         </adminInfo>
-                        <surrogates></surrogates>
                         <listBibl>
                             <bibl></bibl>
                         </listBibl>
@@ -166,12 +137,7 @@
                     <list>
                         <item facs="">
                             <term ref="subject_">
-                                <p>Hospitals</p>
-                            </term>
-                        </item>
-                        <item facs="">
-                            <term ref="subject_">
-                                <p>Quarantine</p>
+                                <p>Alchemy</p>
                             </term>
                         </item>
                     </list>
@@ -179,7 +145,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -187,12 +153,13 @@
         </profileDesc>
         <revisionDesc>
             <change when="2026-05-05" who="Victoria Sloyan">Transformed Calm xml export to TEI xml file using a transformation scenario</change>
-            <change when="2026-11-25" who="Mitch Hubner">Manual edits following automated Calm-TEI transformation</change>
+            <change when="2026-11-23" who="Hannah Nagle">Manual edits following automated Calm-TEI transformation</change>
         </revisionDesc>
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>
+

@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_231">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_230">
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>MS_231</title>
+                <title>MS_230</title>
                 <title type="collection">Wellcome Collection</title>
                 <respStmt xml:id="SM">
                     <resp when="1973">Cataloguer</resp>
                     <persName>S. A. J. Moorat</persName>
                 </respStmt>
-                <respStmt xml:id="MH">
-                    <resp when="2003-12-22">Calm encoder</resp>
-                    <persName>Hiltoncm</persName>
+                <respStmt xml:id="JE">
+                    <resp when="2014-07-17">Calm encoder</resp>
+                    <persName>EdgeJ</persName>
                 </respStmt>
             </titleStmt>
             <publicationStmt>
@@ -27,7 +27,7 @@
                 <distributor>
                     <email>library@wellcome.org</email>
                 </distributor>
-                <idno type="msID">MS.231</idno>
+                <idno type="msID">MS.230</idno>
             </publicationStmt>
             <sourceDesc>
                 <msDesc>
@@ -36,82 +36,80 @@
                         <settlement>London</settlement>
                         <institution>Wellcome Collection</institution>
                         <repository>Wellcome Library</repository>
-                        <idno type="shelfmark">MS.231</idno>
+                        <idno type="shelfmark">MS.230</idno>
                         <altIdentifier type="CalmRef">
-                            <idno>MS231</idno>
+                            <idno>MS230</idno>
                         </altIdentifier>
                         <altIdentifier type="accession">
-                            <idno>76058</idno>
+                            <idno>43833</idno>
                         </altIdentifier>
                         <altIdentifier type="previous">
-                            <idno/>
+                            <idno></idno>
                         </altIdentifier>
                         <altIdentifier type="CalmID">
-                            <idno>b7bdd39a-1ac5-42ac-bc75-0bde75ea8b6c</idno>
+                            <idno>71d32ec9-0e58-4cbc-85f9-6a470aca9515</idno>
                         </altIdentifier>
                         <altIdentifier type="Sierra">
-                            <idno>b19676724</idno>
+                            <idno>b19567261</idno>
                         </altIdentifier>
                     </msIdentifier>
                     <msContents>
-                        <summary><p>Sferamundi: Fol. 1 AL padre al filio: et ad spirito sancto/Per ogni secul sia gloria: et honore./ 18 Doue si nauicca e finisse qui/L asia magiore [sic] el fiume tanai.//Finis.//(Within an outlined scroll in red) Questa sie opera del fa. ri. na.</p></summary>
-                        <textLang mainLang="" source="IANA"/>
-                        <msItem n="1" xml:id="MS_231_1">
-                            <author/>
-                            <title type="original">Gregorio Dati (1362-1436)</title>
-                            <title type="standard">Previous title, changed June 2024: "Leonardo de Pierio Dati (-1426)"</title>
-                            <textLang mainLang="" source="IANA"/>
-                            <filiation><p>Farina has not been identified, but is presumably the name of the scribe. For a note on the contents of this poem, cf. entry for MS.230.</p>
-                                <p>The Authorship of the work is disputed. The 1859 B.M. Catalogue assigns it to Leonardo Dati, and not to Gregorio [1362-1436] and this attribution was originally used in this catalogue record (though it also confused Leonardo di Stagio Dati with Leonardo de Piero Dati). However, the work is attributed to Leonardo's brother Gregorio in the G.K.W. and in Klebs and modern scholarship agrees the evidence is strongly in favour of crediting Gregorio with authorship. It was first printed at Florence in 1472, and there were a number of other 15th cent. editions.</p></filiation>
-                            <filiation/>
+                        <summary> 
+                            <p><b>Contents</b></p>
+                            
+                            <p>1. ff. Gregorio Dati, <i>La sfera</i> in Italian [Incomplete.]</p>
+                            
+                            <p><i>La sfera</i> is an astronomical-geographical poem written in ottava rima, probably by the merchant Gregorio Dati (1362-1436), though some catalogues credit authorship to his brother Leonardo de Stagio Dati, friar and humanist, master general of the Dominican order from 1414-26. On this tract see Leonardo Dati, Raffaello Gualterotti, Giovanni Maria Tolosani, Gustavo Camillo Galletti, <i>La sfera libri quattro in ottava rima scritti nel secolo 14. da Leonardo di Stagio Dati ... aggiuntavi La nuova sfera pure in ottava rima di Gio. M. Tolosani da Colle ... e L'America di Raffaello Gualterotti</i> (Molini., 1859)</p>
+                            
+                            <p>For scholarship concerning authorship of the work, see Clemens, Raymond. “Medieval Maps in a Renaissance Context: Gregorio Dati and the Teaching of Geography in Fifteenth-Century Florence.” Cartography in Antiquity and the Middle Ages: Fresh Perspectives, New Methods. Richard Talbert and Richard Unger, eds. Leiden: Brill, 2008, 237–56 and Bertolini, Lucia. “L’attribuzione della Sfera del Dati nella tradizione manoscritta,” in Studi offerti a Gianfranco Contini dagli allievi pisani. Florence: Le Lettere, 1984, 33–43.</p>
+                        </summary>
+                        
+                        <textLang mainLang="it" source="IANA">Italian</textLang>
+                        <msItem n="1" xml:id="MS_230_1">
+                            <author></author>
+                            <title type="original">Gregorio Dati, <i>La sfera</i></title>
+                            <title type="standard">Previous title, changed in June 2024: "Leonardo de Piero Dati, La sfera"</title>
+                            <textLang mainLang="it" source="IANA">Italian</textLang>
+                            <filiation>The Authorship of the work is disputed. The 1859 B.M. Catalogue assigns it to Leonardo Dati, and not to Gregorio [1362-1436] and this attribution was originally used in this catalogue record (though it also confused Leonardo di Stagio Dati with Leonardo de Piero Dati). However, the work is attributed to Leonardo's brother Gregorio in the G.K.W. and in Klebs and modern scholarship agrees the evidence is strongly in favour of crediting Gregorio with authorship. It was first printed at Florence in 1472, and there were a number of other 15th cent. editions.</filiation>
                         </msItem>
                     </msContents>
                     <physDesc>
                         <objectDesc form="codex">
-                            <supportDesc material="">1 volume
-                                <extent>18 ll folio.
+                            <supportDesc material="paper">
+                                <extent>32 ll. (last bl.). folio.
                                     <dimensions type="leaf" unit="cm">
-                                        <dim type="width">20 cm</dim>
-                                        <dim type="length">29.5 cm</dim>
-                                    </dimensions>
-                                    <dimensions type="written" unit="cm">
-                                        <dim type="width"></dim>
-                                        <dim type="length"></dim>
+                                        <dim type="width">21.5 cm</dim>
+                                        <dim type="length">28.5 cm</dim>
                                     </dimensions>
                                 </extent>
-                                <foliation>A foliation has been supplied in pencil.</foliation>
-                                <collation/>
-                                <condition><p>Margins of some leaves frayed, with slight loss of text: second leaf torn.</p>
-                                 </condition>
-                                <support>
-                                    <watermark/>
-                                </support>
+                                <condition>The first 5 leaves and fol. 21 are wanting: most of the leaves from fol. 15 onward are damaged, especially in the lower margins.
+                                </condition>
                             </supportDesc>
                             <layoutDesc>
-                                <layout writtenLines="32">Written 32 to lines to a page in Italian ottava rima.</layout>
+                                <layout writtenLines="2">
+                                    <p>Two stanzas to each leaf</p>
+                                </layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote script="Gothic">Written in a rounded gothic hand.</handNote>
+                            <handNote script="Cursive">Written in an Italian cursive hand.</handNote>
                         </handDesc>
                         <decoDesc>
-                            <decoNote type="marginal"/>
-                            <decoNote type="illustration">Illustrated with 8 astronomical figures in water-colour.</decoNote>
-                            <decoNote type="rubrication">Initial A on the first leaf in red and yellow, some headings in red.</decoNote>
+                            <decoNote type="illustration">There are 62 water-colours drawings, 2 on each leaf.</decoNote>
+                            <decoNote type="rubrication"> There is an ornamental initial in red at the beginning of each stanza.</decoNote>
                         </decoDesc>
-                        <additions/>
                         <bindingDesc>
                             <binding>
-                                <p>Unbound.</p>
+                                <p>Levant morocco gilt binding by Rivière.</p>
                             </binding>
                         </bindingDesc>
                     </physDesc>
                     <history>
                         <origin>
-                            <origDate>c.1475</origDate>
+                            <origDate>Mid 15th Century</origDate>
                         </origin>
                         <provenance/>
-                        <acquisition>Purchased from Hodgson London, from Lot 551, on 9-11 December 1931.</acquisition>
+                        <acquisition>Purchased from David Tonioli for £2 5s 0d on April 22nd 1925.</acquisition>
                     </history>
                     <additional>
                         <adminInfo>
@@ -127,25 +125,18 @@
                                 </source>
                             </recordHist>
                             <availability status="free">
-                                <p/>
-                            </availability>
-                            <availability>
-                                <licence/>
+                                <p></p>
+                                <licence></licence>
                             </availability>
                             <custodialHist>
-                                <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
+                                <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, <i>Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library</i> (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
                                 <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent> 
-                                <custEvent type="exhibition"/>
-                                <custEvent type="digitised">Digitised: Yes (available online)</custEvent>
+                                <custEvent type="digitised">Digitised: Yes</custEvent>
                             </custodialHist>
                         </adminInfo>
-                        <surrogates/>
-                        <surrogates/>
                         <listBibl>
-                            <bibl/>
-                        </listBibl>
-                        <listBibl>
-                            <bibl><p>The &lt;a href="https://sites.google.com/ncf.edu/sfera-project/home"&gt;La Sfera Project[/a] is the home of numerous scholarly efforts concerning the work, including a list of all known manuscript versions.</p></bibl>
+                            <bibl><p>Select images of this work were taken by the Wellcome Historical Medical Museum: <a href="https://wellcomecollection.org/works/s2dk69v3">WT/D/1/20/1/62/78</a></p>
+                                <p>The <a href="https://sites.google.com/ncf.edu/sfera-project/home">Sfera Project</a> is the home of numerous scholarly efforts concerning the work, including a list of all known manuscript versions.</p></bibl>
                         </listBibl>
                     </additional>
                 </msDesc>
@@ -176,22 +167,27 @@
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p></p>Mathematical geography</p>
+                                <p>Mathematical geography</p>
                             </term>
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p></p>Geography, Ancient</p>
+                                <p>Fortune-telling</p>
                             </term>
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p></p>Poetry</p>
+                                <p>Geography, Ancient</p>
                             </term>
                         </item>
                         <item facs="">
                             <term ref="subject_">
-                                <p></p>Maps</p>
+                                <p>Poetry</p>
+                            </term>
+                        </item>
+                        <item facs="">
+                            <term ref="subject_">
+                                <p>Maps</p>
                             </term>
                         </item>
                     </list>
@@ -199,7 +195,7 @@
                 <keywords scheme="#MeSH">
                     <list>
                         <item facs="">
-                            <term ref="subject_"/>
+                            <term ref="subject_"></term>
                         </item>
                     </list>
                 </keywords>
@@ -212,7 +208,7 @@
     </teiHeader>
     <text>
         <body>
-            <p/>
+            <p></p>
         </body>
     </text>
 </TEI>
