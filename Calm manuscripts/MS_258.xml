@@ -1,8 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng"
-            type="application/xml"
-            schematypens="http://relaxng.org/ns/structure/1.0"
-        ?>
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_258">
   <teiHeader>
     <fileDesc>
@@ -47,7 +44,7 @@
               <idno>52394</idno>
             </altIdentifier>
             <altIdentifier type="previous">
-              <idno/>
+              <idno></idno>
             </altIdentifier>
             <altIdentifier type="CalmID">
               <idno>7d30520e-eaf8-4bfd-97b1-54d23c3a9eb5</idno>
@@ -58,7 +55,7 @@
           </msIdentifier>
           <msContents>
             <summary>Directions for the Right Honourable [Countess] of Huntingdon her children and famel[y] beinge at Weston. Author's holograph [?] MS. The 'Directions' are followed by 'A note of the receipte of the drink sent to Mrs. Bisse...'.</summary>
-            <textLang mainLang="" source="IANA">Latin</textLang>
+            <textLang mainLang="la" source="IANA">Latin</textLang>
             <msItem n="1" xml:id="MS_258_1">
               <author>Elkin, Richard</author>
               <title type="original">Elkin, Richard</title>
@@ -70,24 +67,21 @@
           </msContents>
           <physDesc>
             <objectDesc form="codex">
-              <supportDesc material="">1 volume<extent>16 ll. (first &amp; last ll. bl.). 4to. 201/2 x 15 cm. Unbound. First (blank) leaf damaged: corners of the next two leaves torn away.<dimensions type="leaf" unit="cm"><dim type="width"/><dim type="length"/></dimensions><dimensions type="written" unit="cm"><dim type="width"/><dim type="length"/></dimensions></extent><foliation/><collation/><condition><p/><p/><p/><p/></condition><support><watermark/></support></supportDesc>
-              <layoutDesc>
-                <layout writtenLines="">
-                  <note/>
-                </layout>
-              </layoutDesc>
+              <supportDesc material="paper">
+                <extent>16 ll. (first &amp; last ll. bl.).
+                  <dimensions type="leaf" unit="cm">
+                    <dim type="width">15 cm</dim>
+                    <dim type="length">20.5 cm</dim>
+                  </dimensions>
+                </extent>
+                <foliation/>
+                <collation/>
+                <condition><p>First (blank) leaf damaged: corners of the next two leaves torn away.</p></condition>
+              </supportDesc>
             </objectDesc>
-            <handDesc>
-              <handNote script=""/>
-            </handDesc>
-            <decoDesc>
-              <decoNote type="marginal"/>
-              <decoNote type="illustration"/>
-            </decoDesc>
-            <additions/>
             <bindingDesc>
               <binding>
-                <p>16 ll. (first &amp; last ll. bl.). 4to. 201/2 x 15 cm. Unbound. First (blank) leaf damaged: corners of the next two leaves torn away.</p>
+                <p>Unbound.</p>
               </binding>
             </bindingDesc>
           </physDesc>
@@ -95,9 +89,8 @@
             <origin>
               <origDate>c. 1620</origDate>
             </origin>
-            <provenance/>
-            <acquisition>Purchased 1930.</acquisition>
-            <acquisition type="accrual"/>
+            <provenance>The Countess of Huntingdon mentioned is probably Elizabeth Hastings, wife of Henry, the fifth Earl. She was the daughter and heiress of Ferdinando, Earl of Derby, and died in 1633.</provenance>
+            <acquisition>Purchased 25th January 1930 for £5 5s from Maggs.</acquisition>
           </history>
           <additional>
             <adminInfo>
@@ -112,25 +105,18 @@
                   </bibl>
                 </source>
               </recordHist>
-              <availability status="">
-                <p/>
-              </availability>
-              <availability>
-                <licence/>
+              <availability status="free">
+                <p></p>
+                <licence></licence>
               </availability>
               <custodialHist>
                 <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, [i]Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library[/i] (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
-                <custEvent type="exhibition"/>
-                <custEvent type="digitised">Digitised: </custEvent>
+                <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent>
+                <custEvent type="digitised">Digitised: No</custEvent>
               </custodialHist>
             </adminInfo>
-            <surrogates/>
-            <surrogates/>
             <listBibl>
-              <bibl>The Countess of Huntingdon mentioned is probably Elizabeth Hastings, wife of Henry, the fifth Earl. She was the daughter and heiress of Ferdinando, Earl of Derby, and died in 1633.</bibl>
-            </listBibl>
-            <listBibl>
-              <bibl/>
+              <bibl></bibl>
             </listBibl>
           </additional>
         </msDesc>
@@ -166,7 +152,7 @@
             </item>
             <item facs="">
               <term ref="subject_">
-                <p>[p]Formulas, recipes, etc.</p>
+                <p>Formulas, recipes, etc.</p>
               </term>
             </item>
           </list>
@@ -174,7 +160,7 @@
         <keywords scheme="#MeSH">
           <list>
             <item facs="">
-              <term ref="subject_"/>
+              <term ref="subject_"></term>
             </item>
           </list>
         </keywords>
@@ -182,12 +168,12 @@
     </profileDesc>
     <revisionDesc>
       <change when="2026-05-05" who="Victoria Sloyan">Transformed Calm xml export to TEI xml file using a transformation scenario</change>
-      <change when="" who="">Manual edits following automated Calm-TEI transformation</change>
+      <change when="2026-12-04" who="Lara Salha">Manual edits following automated Calm-TEI transformation</change>
     </revisionDesc>
   </teiHeader>
   <text>
     <body>
-      <p/>
+      <p></p>
     </body>
   </text>
 </TEI>
