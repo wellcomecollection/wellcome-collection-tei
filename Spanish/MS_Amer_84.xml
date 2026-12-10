@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_Amer_84">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MS Amer 84</title>
+            <title type="collection">Wellcome Collection</title>
+            <respStmt xml:id="RP">
+               <resp when="1983">Cataloguer</resp>
+               <persName>Robin Price</persName>
+            </respStmt>
+            <respStmt xml:id="AP">
+               <resp when="2021">Template</resp>
+               <persName>Adrian Plau</persName>
+            </respStmt>
+            <respStmt xml:id="OCV">
+               <resp when="2022-08-22">TEI Encoder</resp>
+               <persName>Odalys Caballero</persName>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Wellcome Collection</publisher>
+            <idno>UkLW</idno>
+            <address>
+               <orgName type="institution">Wellcome Collection</orgName>
+               <street>215 Euston Rd</street>
+               <settlement>London</settlement>
+               <postCode>NW1 2BE</postCode>
+            </address>
+            <distributor>
+               <email>collections@wellcomecollection.org</email>
+            </distributor>
+            <idno type="msID">MS Amer 84</idno>
+            <idno type="catalogue"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <settlement>London</settlement>
+                  <institution>Wellcome Collection</institution>
+                  <repository>Wellcome Library</repository>
+                  <idno type="shelfmark">WMS/Amer.84</idno>
+                  <altIdentifier type="Sierra">
+                     <idno>b19680764</idno>
+                  </altIdentifier>        
+                  <altIdentifier type="CalmRef">
+                     <idno>MSAmer84</idno>
+                  </altIdentifier>
+                  <altIdentifier type="PublicRef">
+                     <idno>WMS/Amer.84</idno>
+                  </altIdentifier>
+                  <altIdentifier type="CalmID">
+                     <idno>8fb037aa-4cbe-4cce-af3a-3a4f0bb97143</idno>
+                  </altIdentifier>
+                  </msIdentifier>
+               <msContents>
+                  
+                  
+                  <summary>Discurso y relación en la que El Catedrático jubilado de Medicina, C. Juan Manuel Gonzalez Urueña dá cuenta del estado que guarda
+                     El Establecimiento Médicoquirúrgico de Michoacán y de la instruccion que sus alumnos adquirieron en el curso que concluyó el dia 
+                     30 de Noviembre de 1.844.  Produced in Morelia, Michoacán, Mexico. A scribal copy of a prize-giving speech at the close of the course for 
+                     1842-44. González Urueña expatiates on the value of medicine and physician to society, recounts the history of the School of Medicine, 
+                     records the numbers of students and the names of the present cursantes, and ends by attacking contemporary medical charlatanism.
+                  
+                  Born in Michoacan of Spanish parents he became a pupil of Luis Montaila [1755- 1820) and Casimiro Liceaga [1792 - 1855) in Mexico City, 
+                  where he qualified as physician in 1822. He set up the first school of medicine in Morelia in 1830, abolished by the Union Government in 1852.
+                  Several times Deputy to the State Congress of Michoacan, three times Governor of the State, and three times Deputy to the Union Congress, he earned the enmity of Santa-Anna,
+                  and died on his way into exile. His work appeared in both medical and lay periodicals, and his monographs include work on cholera,diabetes,hydropathy,a textbook on anatomy 
+                  and a manual on the treatment of smallpox, besides further unpublished medical material and translations from the comedies of Mme. de Genlis.
+                  </summary>
+                 
+                  <textLang mainLang="es" source="IANA">Spanish</textLang>
+                  
+                  <msItem n="1" xml:id="MS_Amer_84_1">
+                     
+                     <author key="">Gonzalez Urueña, Juan Manuel, 1802-1854</author>
+                     
+                     <title type="supplied">[Scribal copy of a prize-giving speech at the close of the 1842–1844 academic year].</title>
+                 
+                     
+                 
+                     <textLang otherLangs="en" source="IANA">English</textLang>    
+                     
+                
+                     
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="paper"><support/>                        
+                        <extent>30 ll.
+                           <dimensions unit="cm" type="leaf">
+                              <dim type="width">16 cm</dim>
+                              <dim type="length">21.5 cm</dim>
+                           </dimensions>
+                        </extent>
+                        
+                        
+                     </supportDesc>
+                    
+                  </objectDesc>
+                 
+                
+                  <bindingDesc>
+                     <binding>
+                        <p>Contemporary gold-tooled leather binding.</p>
+                     </binding>
+                  </bindingDesc>
+                  
+               </physDesc>
+               <history>
+                  <origin>
+                     <origPlace>
+                        <country>Morelia, Michoacan, Mexico</country>
+                        <region>North America</region>
+                     </origPlace>
+                     <origDate calendar="Gregorian">1844.</origDate>
+                  </origin>
+                  <provenance>Formerly part of the León Collection</provenance>
+                  <acquisition>Purchased 1927.</acquisition>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>
+                           <bibl>
+                              <title>Catalogue of medical Americana in the Library of the  Wellcome Institute for the History of Medicine</title>
+                              <author>Robin Price.</author>
+                              <date>1557-1821<note>from Latin America and the Caribbean Islands</note>1575-1927<note>manuscripts from the Americas</note></date>
+                              <note>P. 221</note>
+                              <note>https://wellcomecollection.org/works/grwhkxyf</note>
+                           </bibl>
+                        </source>
+                     </recordHist>
+                     <availability status="free">
+                        <p></p>
+                        <licence></licence>
+                     </availability>
+                     
+                     <custodialHist>
+                        <custEvent type="Cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Transformation Programme 2026.</custEvent>
+                     </custodialHist>
+                  </adminInfo>
+                  <listBibl>
+                     <head/>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <classDecl>
+            <taxonomy xml:id="LCSH">
+               <bibl>
+                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
+               </bibl>
+            </taxonomy>
+            <taxonomy xml:id="MeSH">
+               <bibl>
+                  <ref target="https://www.nlm.nih.gov/mesh/meshhome.html">MeSH</ref>
+               </bibl>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords scheme="#LCSH">
+               <list>
+                  <item facs="">
+                     <term ref="subject_"/>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#MeSH">
+               <list>
+                  <item facs="">
+                     <term ref="subject_"/>
+                  </item>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-11-20"></change>
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <surface/>
+   </facsimile>
+   <text>
+      <body>
+         <p/>
+      </body>
+   </text>
+</TEI>
