@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_Amer_89">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MS Amer 89</title>
+            <title type="collection">Wellcome Collection</title>
+            <respStmt xml:id="RP">
+               <resp when="1983">Cataloguer</resp>
+               <persName>Robin Price</persName>
+            </respStmt>
+            <respStmt xml:id="AP">
+               <resp when="2021">Template</resp>
+               <persName>Adrian Plau</persName>
+            </respStmt>
+            <respStmt xml:id="OCV">
+               <resp when="2022-08-22">TEI Encoder</resp>
+               <persName>Odalys Caballero</persName>
+            </respStmt>
+         <publicationStmt>
+            <publisher>Wellcome Collection</publisher>
+            <idno>UkLW</idno>
+            <address>
+               <orgName type="institution">Wellcome Collection</orgName>
+               <street>215 Euston Rd</street>
+               <settlement>London</settlement>
+               <postCode>NW1 2BE</postCode>
+            </address>
+            <distributor>
+               <email>collections@wellcomecollection.org</email>
+            </distributor>
+            <idno type="msID">MS Amer 89</idno>
+            <idno type="catalogue"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <settlement>London</settlement>
+                  <institution>Wellcome Collection</institution>
+                  <repository>Wellcome Library</repository>
+                  <idno type="shelfmark">WMS/Amer.89</idno>
+                  <altIdentifier type="Sierra">
+                     <idno>b1873280x</idno>
+                  </altIdentifier>        
+                  <altIdentifier type="CalmRef">
+                     <idno>MSAmer89</idno>
+                  </altIdentifier>
+                  <altIdentifier type="PublicRef">
+                     <idno>WMS/Amer.89</idno>
+                  </altIdentifier>
+                  <altIdentifier type="CalmID">
+                     <idno>4b6b66c0-3c45-4872-ae3b-bbbf91c1998e</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>Extracto de las Providencias dictadas por la Junta principal de Caridad, de que fue Presidente El ... Sr. Dr. D. Alonso Nuñez de Haro y
+                     Peralta .... Coleccion de los Oficios .... Estados que manifiestan sus piadosos efectos en la Epidemia de Viruelas que huvo en la Ciudad de Mexico
+                     el año de 1797.   
+                     
+                     This concluding report of the Secretary, dated 28 April 1798, summarises the action undertaken to ameliorate the effects of the great
+                     smallpox epidemic of New Spain 1797-98, from the confidential Viceregal circular of 28 February 1797 [see M.150] to the financial report
+                     by the Treasurer, Antonio Basoco [used by Cooper (1965), pp. 149-152], and the apportioned return of the remaining relief money to the original 
+                     contributors.The figures for the total number of those infected and the sums disbursed agree with the figures of the Resumen
+                     general issued by the sameJunta Principal [see M.122; and, for the most reliable estimate, M.97].</summary>
+                  
+                  <textLang mainLang="es" source="IANA">Spanish</textLang>
+                  
+                  <msItem n="1" xml:id="MS_Amer_89_1">
+                     
+                     <author key="">Junta Principal de Caridad. Mexico</author>
+                     
+                     <title type="supplied">[Report on measures against the smallpox epidemic in New Spain, 1797–1798]. </title>   
+                     
+                                    
+                                        
+                     <textLang otherLangs="en" source="IANA">English</textLang>
+                    
+                     
+                  
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc form="codex">
+                     <supportDesc material="paper">
+                        <support/>
+                        <extent>9 ll.<dimensions unit="cm" type="leaf">
+                           <dim type="width">20 cm</dim>
+                           <dim type="length">30 cm</dim>
+                           </dimensions>
+                        </extent>
+                        <foliation/>
+                       
+                     </supportDesc>
+                     
+                    
+                    
+                  </objectDesc>
+                  <handDesc>
+                     <handNote>Signed, with rubríca, by the Secretary to the Junta Principal, Luis Gonzaga de Ibarrola, also Escribano mayor
+                        to the Real Tribunal de Consulado of Mexico and its successor from at least 1790 to at least 1821.</handNote>
+                  </handDesc> 
+                  
+           
+                  <bindingDesc>
+                     <binding>
+                        <p>Contemporary full calf.</p>
+                     </binding>
+                  </bindingDesc>
+               </physDesc>
+              
+               <history>
+                  <origin>
+                     <origPlace>
+                        <country>Mexico</country>
+                        <region>North America</region>
+                     </origPlace>
+                     <origDate calendar="Gregorian">1798</origDate>
+                  </origin>
+                  <provenance>Formerly part of the León Collection</provenance>
+                  <acquisition>Purchased 1927.</acquisition>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>
+                           <bibl>
+                              <title>An Annotated Catalogue of Medical Americana in the Library of the Wellcome Institute for the History of Medicine</title>
+                              <author>Robin Price</author>
+                              <placeName>London</placeName>
+                              <publisher>Wellcome Institute for the History of Medicine</publisher>
+                              <date>1983</date>
+                              <note>p. 248</note>
+                           </bibl>
+                        </source>
+                     </recordHist>
+                     <availability status="free">
+                        <p></p>
+                        <licence></licence>
+                     </availability>
+                     
+                     <custodialHist>
+                        <custEvent type="Cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Transformation Programme 2026.</custEvent>
+                     </custodialHist>
+                  </adminInfo>
+                  <listBibl>
+                     <head/>
+                     <bibl/>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <classDecl>
+            <taxonomy xml:id="LCSH">
+               <bibl>
+                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
+               </bibl>
+            </taxonomy>
+            <taxonomy xml:id="MeSH">
+               <bibl>
+                  <ref target="https://www.nlm.nih.gov/mesh/meshhome.html">MeSH</ref>
+               </bibl>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords scheme="#LCSH">
+               <list>
+                  <item facs="">
+                     <term ref="subject_"/>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#MeSH">
+               <list>
+                  <item facs="">
+                     <term ref="subject_"/>
+                  </item>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-10"></change>
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <surface/>
+   </facsimile>
+   <text>
+      <body>
+         <p/>
+      </body>
+   </text>
+</TEI>
