@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_278">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>MS_278</title>
+                <title type="collection">Wellcome Collection</title>
+                <respStmt xml:id="SM">
+                    <resp when="1973">Cataloguer</resp>
+                    <persName>S. A. J. Moorat</persName>
+                </respStmt>
+                <respStmt xml:id="RM">
+                    <resp when="2002-10-08">Calm encoder</resp>
+                    <persName>Macfarlr</persName>
+                </respStmt>
+            </titleStmt>
+            <publicationStmt>
+                <publisher>Wellcome Collection</publisher>
+                <idno>UkLW</idno>
+                <address>
+                    <orgName>Wellcome Collection</orgName>
+                    <street>215 Euston Rd</street>
+                    <settlement>London</settlement>
+                    <postCode>NW1 2BE</postCode>
+                </address>
+                <distributor>
+                    <email>library@wellcome.org</email>
+                </distributor>
+                <idno type="msID">MS.278</idno>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <country>United Kingdom</country>
+                        <settlement>London</settlement>
+                        <institution>Wellcome Collection</institution>
+                        <repository>Wellcome Library</repository>
+                        <idno type="shelfmark">MS.278</idno>
+                        <altIdentifier type="CalmRef">
+                            <idno>MS278</idno>
+                        </altIdentifier>
+                        <altIdentifier type="accession">
+                            <idno>60894</idno>
+                        </altIdentifier>
+                        <altIdentifier type="previous">
+                            <idno/>
+                        </altIdentifier>
+                        <altIdentifier type="CalmID">
+                            <idno>f5677f53-3eac-4605-8b8a-1c6119606f07</idno>
+                        </altIdentifier>
+                        <altIdentifier type="Sierra">
+                            <idno>b19293598</idno>
+                        </altIdentifier>
+                    </msIdentifier>
+                    <msContents>
+                        <summary>Copies of legal documents relating to the family and other affairs of Mathurin Fournier, Maître-Chirurgien à Périgueux, from 1595 to 1620, in French. At the end is a collection of medical receipts, also in French, by a late 17th century physician, who in several cases mentions the effects of remedies upon his patients.</summary>
+                        <textLang mainLang="fr" source="IANA">French</textLang>
+                        <msItem n="1" xml:id="MS_278_1">
+                            <author>Fournier, Mathurin</author>
+                            <title type="original">Legal documents relating to Mathurin Fournier</title>
+                            <title type="standard"/>
+                            <textLang mainLang="fr" source="IANA">French</textLang>
+                            <filiation/>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codex">
+                            <supportDesc material="paper">
+                                <extent>81 ll. + 18 bl. ll. + 83 pp. folio.
+                                    <dimensions type="leaf" unit="cm">
+                                        <dim type="width">22.5 cm</dim>
+                                        <dim type="length">35.5 cm</dim>
+                                    </dimensions>
+                                    <dimensions type="written" unit="cm">
+                                        <dim type="width"/>
+                                        <dim type="length"/>
+                                    </dimensions>
+                                </extent>
+                                <foliation/>
+                                <collation/>
+                                <condition>Binding is worn. The last leaf is slightly defective, and the MS. is damp-stained throughout. The first leaf of the Receipts is wanting.</condition>
+                                <support>
+                                    <watermark/>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout>
+                                    <note/>
+                                </layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote script=""/>
+                        </handDesc>
+                        <decoDesc>
+                            <decoNote type="marginal"/>
+                            <decoNote type="illustration"/>
+                        </decoDesc>
+                        <additions>Inside the lower cover is inscribed 'Le 12 avril 1674, Mr Pomart nous a fiancé ...' and below 'Le 26 entre une et deux i'espouzay dans l'église de St. Jehan Mr Pommart aussi nous espouza'. These inscriptions and two others of the same year relating to his wife's shoes and a corset, are apparently by the writer of the medical receipts.</additions>
+                        <bindingDesc>
+                            <binding>
+                                <p>Original calf binding.</p>
+                            </binding>
+                        </bindingDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate>c. 1675</origDate>
+                            <origPlace>Produced in Périgueux</origPlace>
+                        </origin>
+                        <provenance/>
+                        <acquisition>Purchased from Hodgson's on 2nd November 1933, Lot 534.</acquisition>
+                    </history>
+                    <additional>
+                        <adminInfo>
+                            <recordHist>
+                                <source>
+                                    <bibl>
+                                        <title>Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library</title>
+                                        <author>S. A. J. Moorat</author>
+                                        <placeName>London</placeName>
+                                        <publisher>Wellcome Institute for the History of Medicine</publisher>
+                                        <date>1962-1973</date>
+                                    </bibl>
+                                </source>
+                            </recordHist>
+                            <availability status="free">
+                                <p/>
+                                <licence/>
+                            </availability>
+                            <custodialHist>
+                                <custEvent type="cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Systems Transformation Programme 2026.</custEvent>
+                                <custEvent type="cataloguing">Database description transcribed from S.A.J. Moorat, <i>Catalogue of Western Manuscripts on Medicine and Science in the Wellcome Historical Medical Library</i> (London: Wellcome Institute for the History of Medicine, 1962-1973).</custEvent>
+                                <custEvent type="photography">Select images of this work were taken by the Wellcome Historical Medical Museum: WT/D/1/20/1/25/90, WT/D/1/20/1/25/91, WT/D/1/20/1/25/93, WT/D/1/20/1/25/94, WT/D/1/20/1/25/95, WT/D/1/20/1/25/89</custEvent>
+                                <custEvent type="exhibition"/>
+                            </custodialHist>
+                        </adminInfo>
+                        <surrogates/>
+                        <listBibl>
+                            <bibl/>
+                        </listBibl>
+                    </additional>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <classDecl>
+                <taxonomy xml:id="LCSH">
+                    <bibl>
+                        <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
+                    </bibl>
+                </taxonomy>
+                <taxonomy xml:id="MeSH">
+                    <bibl>
+                        <ref target="">MeSH</ref>
+                    </bibl>
+                </taxonomy>
+            </classDecl>
+        </encodingDesc>
+        <profileDesc>
+            <textClass>
+                <keywords scheme="#LCSH">
+                    <list>
+                        <item facs="">
+                            <term ref="subject_">Medicine, Traditional
+                            </term>
+                        </item>
+                        <item facs="">
+                            <term ref="subject_">Formulas, recipes, etc.
+                            </term>
+                        </item>
+                    </list>
+                </keywords>
+                <keywords scheme="#MeSH">
+                    <list>
+                        <item facs="">
+                            <term ref="subject_"/>
+                        </item>
+                    </list>
+                </keywords>
+            </textClass>
+        </profileDesc>
+        <revisionDesc>
+            <change when="2026-05-05" who="Victoria Sloyan">Transformed Calm xml export to TEI xml file using a transformation scenario</change>
+            <change when="2026-12-18" who="Lizzy Peneycad">Manual edits following automated Calm-TEI transformation</change>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <p/>
+        </body>
+    </text>
+</TEI>
