@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="https://raw.githubusercontent.com/bodleian/consolidated-tei-schema/master/msdesc.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="MS_Amer_96">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>MS Amer 96</title>
+            <title type="collection">Wellcome Collection</title>
+            <title>MS Amer 95</title>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Wellcome Collection</publisher>
+            <idno>UkLW</idno>
+            <address>
+               <orgName type="institution">Wellcome Collection</orgName>
+               <street>215 Euston Rd</street>
+               <settlement>London</settlement>
+               <postCode>NW1 2BE</postCode>
+            </address>
+            <distributor>
+               <email>collections@wellcomecollection.org</email>
+            </distributor>
+            <idno type="msID">MS Amer 96</idno>
+            <idno type="catalogue"/>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <settlement>London</settlement>
+                  <institution>Wellcome Collection</institution>
+                  <repository>Wellcome Library</repository>
+                  <idno type="shelfmark">WMS/Amer.96</idno>
+                  
+                  <altIdentifier type="Sierra">
+                     <idno>b18390705</idno>
+                  </altIdentifier>
+                  <altIdentifier type="CalmRef">
+                     <idno>MSAmer96</idno>
+                  </altIdentifier>
+                  <altIdentifier type="PublicRef">
+                     <idno>WMS/Amer.96</idno>
+                  </altIdentifier>
+                  <altIdentifier type="CalmID">
+                     <idno>257405fb-2e8d-47a2-8919-d45c035d8ff5</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               <msContents>
+                  <summary>  
+                     The vacancy was caused by the death in 1808 of José Vicente de la Peña, Catedrático de método from 1806. The letters of appointment
+                     rehearse the submission of three names to the Viceroy, his choice of the first name presented, and the confirmation of the Accountant General 
+                     that the appropriate dues had been paid by the candidate.
+                     
+                     The appointment of the third Proromedico [de Merced, or de Gracia] lay within the prerogative of the 
+                     Viceroy since the Real Cedula of 18 February 1646 [see Flores (1886- 88), 2, p. 170; and entry under GRACIDA Y BERNAL].
+                  
+                  </summary>
+                 
+                  <textLang mainLang="es" source="IANA">Spanish</textLang>
+                  
+                  <msItem n="1" xml:id="MS_Amer_96_1">
+                     
+                     <author key="">Laws, statutes. &amp;c. New Spain.</author>
+                     
+                     <title key="">Appointment of José Gracida y Bernal as Protomédico de Merced</title>
+                     
+                    
+                     
+                     <textLang otherLangs="en" source="IANA">English</textLang>
+                     
+                  
+                     <filiation/>
+                     <note/>
+                  </msItem>
+               </msContents>
+               
+               <physDesc>
+                  <objectDesc form="folio">
+                     <supportDesc material="On papel sellado for 1808-09.">
+                        <support/>
+                        <extent>4 ll.
+                           <dimensions unit="cm" type="leaf">                              
+                              <dim type="width">21 cm</dim>
+                              <dim type="length">30.5 cm </dim>
+                           </dimensions>
+                        </extent>
+                        
+                        <condition>The upper part of the inner margins damaged, affecting the text. </condition>
+                       
+                     </supportDesc>
+                     
+                              
+                  </objectDesc>
+                  
+                  <handDesc>
+                     <handNote>Signed, with rúbrica, by José de Iturrigaray [Viceroy 1803-08], and counter-signed, with rúbricas, by others.</handNote>
+                  </handDesc>
+                  
+                
+                  <bindingDesc>
+                     <binding>
+                        <p>Unbound</p>
+                     </binding>
+                  </bindingDesc>
+               </physDesc>
+               <history>
+                  <origin>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+                     <origPlace>
+                        <country>Mexico</country>
+                        <region>North America</region>
+                     </origPlace>
+                     <origDate calendar="Gregorian">I 808</origDate>
+                  </origin>
+                  <provenance>Formerly part of the Guerra Collection.</provenance>
+                  
+                  <acquisition>Purchased 1962.</acquisition>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>
+                           <bibl/>
+                        </source>
+                     </recordHist>
+                     <availability status="free">
+                        <p></p>
+                        <licence></licence>
+                     </availability>
+                     
+                     <custodialHist>
+                        <custEvent type="Cataloguing">Manuscripts in CALM were exported and transformed into TEI as part of the Wellcome Collection Transformation Programme 2026.</custEvent>
+                     </custodialHist>
+                  </adminInfo>
+                  <listBibl>
+                     <bibl>
+                        <title>An Annotated Catalogue of Medical Americana in the Library of the Wellcome Institute for the History of Medicine</title>
+                        <author>Robin Price</author>
+                        <placeName>London</placeName>
+                        <publisher>Wellcome Institute for the History of Medicine</publisher>
+                        <date>1983</date>
+                        <note>p. 255</note>
+                     </bibl>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <classDecl>
+            <taxonomy xml:id="LCSH">
+               <bibl>
+                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of Congress Subject Headings</ref>
+               </bibl>
+            </taxonomy>
+            <taxonomy xml:id="MeSH">
+               <bibl>
+                  <ref target="https://www.nlm.nih.gov/mesh/meshhome.html">MeSH</ref>
+               </bibl>
+            </taxonomy>
+         </classDecl>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords scheme="#LCSH">
+               <list>
+                  <item facs="">
+                     <term ref="subject_"/>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#MeSH">
+               <list>
+                  <item facs="">
+                     <term ref="subject_"/>
+                  </item>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-12-22"></change>  
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <surface/>
+   </facsimile>
+   <text>
+      <body>
+         <p/>
+      </body>
+   </text>
+</TEI>
